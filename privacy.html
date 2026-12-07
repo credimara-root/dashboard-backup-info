@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Privacy policy for Dashboard Backup Utility and its Google Drive backup integration." />
   <title>Privacy Policy — Dashboard Backup Utility</title>
   <style>
     body {
@@ -34,33 +35,91 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p><strong>Last updated:</strong> December 7, 2026</p>
+  <p><strong>Application:</strong> Dashboard Backup Utility</p>
+  <p><strong>Operator:</strong> Credimara</p>
+  <p><strong>Effective date:</strong> December 7, 2026</p>
 
-  <h2>1. Data Accessed</h2>
+  <h2>1. Purpose</h2>
   <p>
-    This utility uses Google OAuth credentials with <code>rclone</code> solely to upload,
-    list, and manage backup archive files in Google Drive for personal server backups.
+    Dashboard Backup Utility is an application operated by Credimara for scheduled database
+    backup management on controlled infrastructure. It prepares database snapshots, packages
+    them as backup archives, and transfers those archives to a designated Google Drive folder.
   </p>
 
-  <h2>2. How Data Is Used</h2>
+  <h2>2. Google Data Accessed</h2>
+  <p>
+    The application uses Google OAuth 2.0 and requests the
+    <code>https://www.googleapis.com/auth/drive.file</code> scope. This scope permits access to
+    files created or opened by Dashboard Backup Utility. The application does not request
+    access to unrelated files or folders in the user's Google Drive.
+  </p>
+  <p>
+    The application may access:
+  </p>
   <ul>
-    <li>Backup files are transferred directly to the configured Google Drive backup folder.</li>
-    <li>No user data or backup contents are sold, rented, or shared with third parties.</li>
-    <li>No Google user data is used for advertising, profiling, or training generalized AI/ML models.</li>
+    <li>OAuth access and refresh credentials needed to authorize Google Drive operations.</li>
+    <li>Metadata for backup archive files created or managed by the application.</li>
+    <li>The contents of backup archives uploaded, downloaded, or deleted by the application.</li>
   </ul>
-
-  <h2>3. Data Storage &amp; Retention</h2>
   <p>
-    OAuth tokens and backup archives are stored on the operator's controlled infrastructure and
-    Google Drive account according to configured retention rules. Revoking access in your
-    Google Account permissions immediately stops new API access.
+    The application does not request Google profile information, Gmail, contacts, calendars,
+    or files unrelated to its backup operation.
   </p>
 
-  <h2>4. Contact</h2>
+  <h2>3. How Google Data Is Used</h2>
+  <ul>
+    <li>To upload database backup archives to the configured Google Drive folder.</li>
+    <li>To list or verify the backup archives managed by the application.</li>
+    <li>To download backup archives when an authorized restore is requested.</li>
+    <li>To update or delete application-created archives according to configured retention rules.</li>
+  </ul>
   <p>
-    For questions about this privacy policy or to request removal of stored backup data, contact
-    <a href="mailto:credimara.info@credimara.com.ve">info@credimara.com.ve</a> or call one of the following
-    24/7 phone lines:
+    Google user data is not sold or rented. It is not used for advertising, credit scoring,
+    profiling, public disclosure, or training generalized artificial-intelligence or
+    machine-learning models. Data is not shared with third parties except as necessary to
+    provide and secure the Google Drive backup service.
+  </p>
+
+  <h2>4. Storage and Security</h2>
+  <p>
+    OAuth credentials and backup archives are stored on operator-controlled infrastructure
+    and in the operator's designated Google Drive account. OAuth credentials must be protected
+    like passwords and should be stored separately from public files and source repositories.
+  </p>
+  <p>
+    Reasonable administrative and technical safeguards, including access restriction and
+    retention controls, are used to limit access to the service. No method of storage or
+    transmission is guaranteed to be completely secure.
+  </p>
+
+  <h2>5. Retention and Deletion</h2>
+  <p>
+    Backup archives are retained according to the operator's configured server backup retention
+    schedule. Retention periods may vary for operational or disaster-recovery purposes.
+  </p>
+  <p>
+    The application operator may revoke its Google OAuth authorization at any time in
+    <a href="https://myaccount.google.com/connections">Google Account permissions</a>, which
+    stops future Google API access.
+  </p>
+  <p>
+    To request deletion of stored backup archives or OAuth credentials, contact
+    <a href="mailto:credimara.info@credimara.com.ve">credimara.info@credimara.com.ve</a>.
+    Requests will be handled within a reasonable period, subject to applicable recovery,
+    legal, and security requirements.
+  </p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>
+    Google Drive and Google's OAuth and API services are used solely to provide the backup
+    function. Google's handling of account and authorization data is also governed by the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+  </p>
+
+  <h2>7. Contact</h2>
+  <p>
+    For privacy questions or deletion requests, email
+    <a href="mailto:credimara.info@credimara.com.ve">credimara.info@credimara.com.ve</a>.
   </p>
   <ul>
     <li>0261-6140365 (calls only)</li>
@@ -72,5 +131,12 @@
     <li>0414-6047982</li>
     <li>0412-1629398</li>
   </ul>
+
+  <h2>8. Policy Changes</h2>
+  <p>
+    This policy may be updated to reflect changes to the application or Google API access.
+    The effective date above indicates the latest revision. Material changes will be reflected
+    on this page before they take effect.
+  </p>
 </body>
 </html>
