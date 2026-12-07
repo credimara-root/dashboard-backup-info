@@ -3,12 +3,53 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dashboard Backup Helper</title>
+  <title>Dashboard Backup Utility</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 3rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    nav {
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+    }
+    a {
+      color: #2563eb;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+    }
+  </style>
 </head>
 <body>
-  <h1>Dashboard Backup Helper</h1>
-  <p>Personal utility used with rclone to upload encrypted/compressed database backups to Google Drive.</p>
-  <h2>Privacy Policy</h2>
-  <p>This personal utility only accesses Google Drive files created or managed for automated backups on my own server. No data is shared with third parties or external servers.</p>
+  <nav>
+    <a href="./index.html">Home</a> |
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+
+  <h1>Dashboard Backup Utility</h1>
+  <p>
+    This page documents a personal infrastructure utility that runs alongside
+    <code>rclone</code> to upload scheduled database backup archives to Google Drive.
+  </p>
+
+  <h2>What It Does</h2>
+  <ul>
+    <li>Creates and prepares local database backup snapshots on a managed server.</li>
+    <li>Packages backups into compressed archives and uploads them to a designated backup location in Google Drive.</li>
+    <li>Supports automated, scheduled backup runs without manual intervention.</li>
+  </ul>
+
+  <h2>Privacy & Data Access</h2>
+  <p>
+    Read the full <a href="./privacy.html">Privacy Policy</a> for details on how Google Drive
+    data is accessed, stored, and protected.
+  </p>
 </body>
 </html>
