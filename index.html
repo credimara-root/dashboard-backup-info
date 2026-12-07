@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Dashboard Backup Utility</title>
+  <meta name="description" content="Dashboard Backup Utility automates database backup archives from a managed server to a designated Google Drive folder." />
+  <title>Dashboard Backup Utility — Credimara</title>
   <style>
     body {
       font-family: system-ui, -apple-system, sans-serif;
@@ -35,21 +36,40 @@
 
   <h1>Dashboard Backup Utility</h1>
   <p>
-    This page documents a personal infrastructure utility that runs alongside
-    <code>rclone</code> to upload scheduled database backup archives to Google Drive.
+    Dashboard Backup Utility is a private infrastructure tool operated by Credimara. Its
+    specific purpose is to protect the operator's database information by creating scheduled
+    backups on a managed server and storing compressed backup archives in a designated Google
+    Drive folder. It is not a consumer file-storage or file-sharing service.
   </p>
 
-  <h2>What It Does</h2>
-  <ul>
-    <li>Creates and prepares local database backup snapshots on a managed server.</li>
-    <li>Packages backups into compressed archives and uploads them to a designated backup location in Google Drive.</li>
-    <li>Supports automated, scheduled backup runs without manual intervention.</li>
-  </ul>
+  <h2>How the backup service works</h2>
+  <ol>
+    <li>A scheduled job creates a snapshot of the databases configured by the operator.</li>
+    <li>The job packages the snapshot into a compressed archive on the managed server.</li>
+    <li><code>rclone</code> uses Google OAuth 2.0 to transfer the archive to the configured Google Drive backup folder.</li>
+    <li>The operator can list or restore managed archives, and apply configured retention rules to old backups.</li>
+  </ol>
 
-  <h2>Privacy & Data Access</h2>
+  <h2>Google Drive access</h2>
   <p>
-    Read the full <a href="./privacy.html">Privacy Policy</a> for details on how Google Drive
-    data is accessed, stored, and protected.
+    Google Drive access is used only for this backup and restore workflow. The application is
+    configured to use the <code>drive.file</code> permission, which is intended for files the
+    application creates or opens. It does not need access to unrelated Drive files, Gmail,
+    contacts, or calendars. See the <a href="./privacy.html">Privacy Policy</a> for details on
+    Google data access, use, storage, and deletion requests.
+  </p>
+
+  <h2>Who uses this application</h2>
+  <p>
+    This is an internal tool for the operator's own managed infrastructure and Google Drive
+    account. It is not offered to the general public. The page is public so that users and
+    reviewers can understand the application's purpose and privacy practices without signing in.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions about the application or privacy requests, contact
+    <a href="mailto:credimara.info@credimara.com.ve">credimara.info@credimara.com.ve</a>.
   </p>
 </body>
 </html>
